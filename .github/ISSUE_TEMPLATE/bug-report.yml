@@ -11,16 +11,16 @@ body:
     attributes:
       label: Acknowledgements
       options:
-        - label: I read the documentation and searched existing issues to avoid duplicates
+        - label: I **read the documentation and searched through existing tickets to avoid filing duplicates**
           required: true
 
-        - label: I understand this is a **bug tracker** and anything other than a proven bug will be closed
+        - label: I **understand this is a *bug tracker* and anything other than a confirmed bug report will get closed without doubt**
           required: true
 
-        - label: I understand this is a free project and relies on community contributions
+        - label: I **understand this is a free, non-profit project and relies solely on community contributions**
           required: true
 
-        - label: I read and understood the [Contribution guide](https://github.com/privatenumber/tsx/blob/master/CONTRIBUTING.md)
+        - label: I **read, understand and accept [The Contributor Guideline](https://github.com/irfanstract/pvn-tsx/blob/master/CONTRIBUTING.md), and further accept that failure to abide to it may result in being banned from further participation**
           required: true
 
   - type: markdown
@@ -29,16 +29,16 @@ body:
         ## 📋 Show us the bug
 
         > [!CAUTION]
-        > Without proving the bug is in tsx via *minimal* reproduction, your issue will be closed without response.
+        > **Without showing the bug is in tsx -- via *minimized* reproduction (SSCCE) -- we'll close your issue right without notice.**
 
-        The minimal reproduction is the core of your issue. This is usually all we read.
+        A *minimised reproduction (SSCCE)* is the heart of your ticket. This is usually all we read, not more.
 
-        The first thing we'll do is scrutinize every code, file, and dependency to see how they impact the bug. If you can delete it and still produce the bug, it's not needed.
+        The first thing we'll do, is to scrutinise every code, file, and dependency to see how they impact the bug. If you can omit it and still reproduce it, that means it's not needed.
 
         **Starter Template**: [Fork this StackBlitz template](https://stackblitz.com/edit/node-huzszn?file=index.ts)
         If it's not reproducible on StackBlitz, upload it to a GitHub repository and use GitHub Actions to show the error.
 
-        Please do your best to _show_ the bug rather than talking about it. This will lead to a speedy resolution.
+        Please do your best to **show it** rather than merely talking about it. This will lead to a speedy fix.
 
   - type: input
     attributes:
@@ -51,7 +51,7 @@ body:
     attributes:
       value: |
         > [!TIP]
-        > **🙋 Need help?** Use [_Priority Support_](https://github.com/sponsors/privatenumber) for debugging help and implementation!
+        > **🙋 Need help?** Use [_Priority Support_](https://github.com/sponsors/irfanstract) for debugging help and implementation!
 
   - type: markdown
     attributes:
@@ -59,23 +59,23 @@ body:
         ## 🗒️ Notes
 
         > [!IMPORTANT]
-        > Please skip this section and focus on minimizing the reproduction. We only read it _after_ verifying the reproduction above.
+        > Please **focus on minimizing the reproduction first**. We only read it **after reading the above**.
 
   - type: textarea
     attributes:
-      label: Problem & expected behavior (under 200 words)
+      label: Problem & Expected Behavior
+      required: true
       value: |
-        Skip this section and let your reproduction do the talking...
 
 
 
 
-        But if you really need to explain, keep it under 200 words:
-        - What happened
-        - What I expected
-        - Error stack trace
-        - Documentation links
-        - Screenshots
+        **Explain clearly:**
+        - **What Actually Happened**
+        - **The Expected Behavior. the expected behaviour and result. anything happening there is supposed to be what the available documentation suggest it should be; link to them here. if not, chances are something wrong with your own code or setup.**
+        - **the error stack trace**
+        - **info abt the platform/OS, the `PATH` value, among other things**
+        - Screenshots (must be on-topic with it, and must clearly explain it)
 
   - type: markdown
     attributes:
@@ -86,11 +86,13 @@ body:
     attributes:
       label: Bugs are expected to be fixed by those affected by it
       options:
-        - label: I'm interested in working on this issue
+        - label: I'm interested in working on this issue further
+          required: true
+        - label: I'm interested in working directly with the code (our code) and pushing up a fix
 
   - type: checkboxes
     attributes:
-      label: Compensating engineering work will speed up resolution and support the project
+      label: Your spending for all the engineering work will accelerate fixes and sustain the project!
       options:
         - label: I'm willing to offer $10 for financial support
 
@@ -98,8 +100,8 @@ body:
     attributes:
       value: |
         ## 🚀 Need immediate help?
-        Escalate this issue by supporting the project as a [_Priority Patron_](https://github.com/sponsors/privatenumber)!
+        Escalate this ticket by supporting the project as a [_Priority Patron_](https://github.com/sponsors/irfanstract)!
 
-        Your concern will receive prompt attention, ensuring faster and more efficient resolution.
+        Your issues will receive prompt attention -- ensuring **faster and efficient solution** to them.
 
-        [→ Become a _Priority Patron_!](https://github.com/sponsors/privatenumber)
+        [→ Become a _Priority Patron_!](https://github.com/sponsors/irfanstract)
